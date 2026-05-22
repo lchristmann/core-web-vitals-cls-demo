@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>CLS Demo</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: large;
+      max-width: 800px;
+      margin: 40px auto;
+      line-height: 1.6;
+    }
+
+    img {
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CLS Demo</h1>
+
+  <p>Watch what happens when the image loads...</p>
+
+  <!-- NO width/height -->
+  <img
+    src="https://picsum.photos/1200/800"
+    alt="Demo image"
+  />
+
+  <p>This text jumps downward after the image loads.</p>
+
+</body>
+</html>
+
+<!-- Fix
+delete the img { width: 100% }
+
+width="1200"
+height="800" 
+-->
